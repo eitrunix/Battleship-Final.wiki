@@ -54,52 +54,40 @@
     <ClCompile Include="Source.cpp">
       <Filter>Source Files\BattleShip</Filter>
     </ClCompile>
-    <ClCompile Include="GameEntity.cpp">
-      <Filter>Source Files\SDL\GameEntity</Filter>
-    </ClCompile>
-    <ClCompile Include="Timer.cpp">
-      <Filter>Source Files\SDL\GameEntity</Filter>
-    </ClCompile>
-    <ClCompile Include="AssetManager.cpp">
-      <Filter>Source Files\SDL\SDL_Manager</Filter>
+    <ClCompile Include="AnimatedTexture.cpp">
+      <Filter>Source Files\SDL\Texture</Filter>
     </ClCompile>
     <ClCompile Include="Texture.cpp">
       <Filter>Source Files\SDL\Texture</Filter>
     </ClCompile>
-    <ClCompile Include="AnimatedTexture.cpp">
-      <Filter>Source Files\SDL\Texture</Filter>
+    <ClCompile Include="AssetManager.cpp">
+      <Filter>Source Files\SDL\SDL_Manager</Filter>
     </ClCompile>
     <ClCompile Include="GraphicsManager.cpp">
       <Filter>Source Files\SDL\SDL_Manager</Filter>
     </ClCompile>
+    <ClCompile Include="GameEntity.cpp">
+      <Filter>Source Files\SDL\GameEntity</Filter>
+    </ClCompile>
+    <ClCompile Include="Timer.cpp">
+      <Filter>Source Files\SDL</Filter>
+    </ClCompile>
     <ClCompile Include="AudioManager.cpp">
-      <Filter>Source Files\SDL\SDL_Manager</Filter>
-    </ClCompile>
-    <ClCompile Include="SDLInputManager.cpp">
-      <Filter>Source Files\SDL\SDL_Manager</Filter>
-    </ClCompile>
-    <ClCompile Include="ScreenManager.cpp">
       <Filter>Source Files\SDL\SDL_Manager</Filter>
     </ClCompile>
     <ClCompile Include="GameManager.cpp">
       <Filter>Source Files\SDL\SDL_Manager</Filter>
     </ClCompile>
+    <ClCompile Include="ScreenManager.cpp">
+      <Filter>Source Files\SDL\SDL_Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="SDLInputManager.cpp">
+      <Filter>Source Files\SDL\SDL_Manager</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="LinkList.h">
-      <Filter>Header Files\Battleship</Filter>
-    </ClInclude>
-    <ClInclude Include="GameEntity.h">
-      <Filter>Header Files\SDL\Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="mathhelper.h">
-      <Filter>Header Files\SDL\Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="Timer.h">
-      <Filter>Header Files\SDL\Entities</Filter>
-    </ClInclude>
-    <ClInclude Include="AssetManager.h">
-      <Filter>Header Files\SDL\SDL_Managers</Filter>
+      <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Texture.h">
       <Filter>Header Files\SDL\Texture</Filter>
@@ -107,8 +95,20 @@
     <ClInclude Include="AnimatedTexture.h">
       <Filter>Header Files\SDL\Texture</Filter>
     </ClInclude>
+    <ClInclude Include="GameEntity.h">
+      <Filter>Header Files\SDL\Entities</Filter>
+    </ClInclude>
     <ClInclude Include="GraphicsManager.h">
       <Filter>Header Files\SDL\SDL_Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="AssetManager.h">
+      <Filter>Header Files\SDL\SDL_Managers</Filter>
+    </ClInclude>
+    <ClInclude Include="Timer.h">
+      <Filter>Header Files\SDL</Filter>
+    </ClInclude>
+    <ClInclude Include="mathhelper.h">
+      <Filter>Source Files\SDL</Filter>
     </ClInclude>
     <ClInclude Include="AudioManager.h">
       <Filter>Header Files\SDL\SDL_Managers</Filter>
