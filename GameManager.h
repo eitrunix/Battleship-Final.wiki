@@ -6,11 +6,6 @@
 #include "SDLInputManager.h"
 #include "AudioManager.h"
 #include "ScreenManager.h"
-#include "GameStateManager.h"
-#include "HealthManager.h"
-#include "PlayableManager.h"
-#include "BoardManager.h"
-
 namespace SDLFramework
 {
 	class GameManager
@@ -34,8 +29,6 @@ namespace SDLFramework
 		bool mQuit;
 		// modules
 		GraphicsManager* mGraphics;
-		GameStateManager* s_Instance;
-		HealthManager* 
 		SDL_Event mEvent;
 		// timer variables
 		const int FRAME_RATE = 60;
